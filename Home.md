@@ -1,1 +1,1 @@
-Welcome to the dhelm-candlebasic wiki!
+Welcome to the dhelm-candlebasic.
