@@ -1,0 +1,1 @@
+Depending on the high, low, opening and closings prices, a candlestick in its basic shape can be of different types. The goal behind the next few sections is to provide a brief overview of basic candle patterns and more importantly the usage of relevant APIs to identify them through computer programs.
